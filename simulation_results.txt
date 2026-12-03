@@ -1,0 +1,102 @@
+==================== SIMULATION RUN ====================
+Saved: 2026-12-03 17:07:57
+
+Simulation Parameters
+-------------------------
+Population size: 10000
+Number of rounds: 50
+Number of turns: 250
+Altruistic proportion: 1
+Selfish proportion: 0
+Reciprocal proportion: 0
+Cost of helping: 3
+Benefit of helping: 4
+Interaction rate: 0.21
+Resource refresh rate: 20
+Amount of resources: 900
+Living cost per round: 1.00
+
+Simulation Results
+-------------------------
+End reason: All rounds completed
+Rounds completed: 50 of 50
+Starting population: 10000
+Final population: 10000
+Survival rate: 100.00%
+Cooperation rate: 100.00%
+Total interactions: 13122318
+Total cooperations: 26244636
+Group score: 97233908.00
+Average resources: 4474.46
+Median resources: 4474.00
+Min resources: 4309.00
+Max resources: 4664.00
+Altruist survival rate: 100.00%
+Selfish survival rate: n/a
+Reciprocal survival rate: n/a
+
+Behavioral Outcomes
+-------------------------
+Behavior      Start  Survived  Survival Avg resource  Avg score Avg helped
+Altruist      10000     10000   100.00%      4474.46    9723.39    2624.46
+Selfish           0         0       n/a            -          -          -
+Reciprocal        0         0       n/a            -          -          -
+
+Population Trend
+-------------------------
+Population stayed the same from 10000 to 10000.
+
+Round Results
+------------------------
+Round 1: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=261964, cooperations=523928, cooperationRate=100.00%, avgResources=971.39
+Round 2: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262038, cooperations=524076, cooperationRate=100.00%, avgResources=1042.80
+Round 3: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262696, cooperations=525392, cooperationRate=100.00%, avgResources=1114.34
+Round 4: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=261999, cooperations=523998, cooperationRate=100.00%, avgResources=1185.74
+Round 5: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262551, cooperations=525102, cooperationRate=100.00%, avgResources=1257.25
+Round 6: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262357, cooperations=524714, cooperationRate=100.00%, avgResources=1328.72
+Round 7: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262491, cooperations=524982, cooperationRate=100.00%, avgResources=1400.22
+Round 8: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262241, cooperations=524482, cooperationRate=100.00%, avgResources=1471.67
+Round 9: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=261776, cooperations=523552, cooperationRate=100.00%, avgResources=1543.02
+Round 10: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=261984, cooperations=523968, cooperationRate=100.00%, avgResources=1614.42
+Round 11: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=261780, cooperations=523560, cooperationRate=100.00%, avgResources=1685.78
+Round 12: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262020, cooperations=524040, cooperationRate=100.00%, avgResources=1757.18
+Round 13: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=263156, cooperations=526312, cooperationRate=100.00%, avgResources=1828.81
+Round 14: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262394, cooperations=524788, cooperationRate=100.00%, avgResources=1900.29
+Round 15: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262720, cooperations=525440, cooperationRate=100.00%, avgResources=1971.83
+Round 16: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262918, cooperations=525836, cooperationRate=100.00%, avgResources=2043.42
+Round 17: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262994, cooperations=525988, cooperationRate=100.00%, avgResources=2115.02
+Round 18: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=263107, cooperations=526214, cooperationRate=100.00%, avgResources=2186.64
+Round 19: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262308, cooperations=524616, cooperationRate=100.00%, avgResources=2258.10
+Round 20: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=263196, cooperations=526392, cooperationRate=100.00%, avgResources=2329.74
+Round 21: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262562, cooperations=525124, cooperationRate=100.00%, avgResources=2401.25
+Round 22: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262196, cooperations=524392, cooperationRate=100.00%, avgResources=2472.69
+Round 23: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262298, cooperations=524596, cooperationRate=100.00%, avgResources=2544.15
+Round 24: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=261981, cooperations=523962, cooperationRate=100.00%, avgResources=2615.55
+Round 25: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262045, cooperations=524090, cooperationRate=100.00%, avgResources=2686.95
+Round 26: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262443, cooperations=524886, cooperationRate=100.00%, avgResources=2758.44
+Round 27: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262336, cooperations=524672, cooperationRate=100.00%, avgResources=2829.91
+Round 28: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262913, cooperations=525826, cooperationRate=100.00%, avgResources=2901.49
+Round 29: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262703, cooperations=525406, cooperationRate=100.00%, avgResources=2973.03
+Round 30: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262824, cooperations=525648, cooperationRate=100.00%, avgResources=3044.60
+Round 31: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262466, cooperations=524932, cooperationRate=100.00%, avgResources=3116.09
+Round 32: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262340, cooperations=524680, cooperationRate=100.00%, avgResources=3187.56
+Round 33: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262511, cooperations=525022, cooperationRate=100.00%, avgResources=3259.06
+Round 34: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262388, cooperations=524776, cooperationRate=100.00%, avgResources=3330.54
+Round 35: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262361, cooperations=524722, cooperationRate=100.00%, avgResources=3402.01
+Round 36: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262643, cooperations=525286, cooperationRate=100.00%, avgResources=3473.54
+Round 37: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262572, cooperations=525144, cooperationRate=100.00%, avgResources=3545.05
+Round 38: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262724, cooperations=525448, cooperationRate=100.00%, avgResources=3616.60
+Round 39: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262371, cooperations=524742, cooperationRate=100.00%, avgResources=3688.07
+Round 40: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262749, cooperations=525498, cooperationRate=100.00%, avgResources=3759.62
+Round 41: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262676, cooperations=525352, cooperationRate=100.00%, avgResources=3831.16
+Round 42: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262461, cooperations=524922, cooperationRate=100.00%, avgResources=3902.65
+Round 43: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262518, cooperations=525036, cooperationRate=100.00%, avgResources=3974.15
+Round 44: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262035, cooperations=524070, cooperationRate=100.00%, avgResources=4045.56
+Round 45: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262504, cooperations=525008, cooperationRate=100.00%, avgResources=4117.06
+Round 46: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262460, cooperations=524920, cooperationRate=100.00%, avgResources=4188.55
+Round 47: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262445, cooperations=524890, cooperationRate=100.00%, avgResources=4260.04
+Round 48: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262242, cooperations=524484, cooperationRate=100.00%, avgResources=4331.49
+Round 49: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262372, cooperations=524744, cooperationRate=100.00%, avgResources=4402.97
+Round 50: population=10000, altruists=10000, selfish=0, reciprocal=0, interactions=262489, cooperations=524978, cooperationRate=100.00%, avgResources=4474.46
+====================== END OF RUN ======================
+
