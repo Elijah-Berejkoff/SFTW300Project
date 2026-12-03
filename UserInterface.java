@@ -368,7 +368,7 @@ public class UserInterface {
                outputArea.setText("Simulation finished: " + controller.getLastMessage() + "\n");
                outputArea.append("Results are shown in the results window.\n");
                outputArea.append("Use \"Save data to file\" to keep them.\n");
-               showResultsWindow("Simulation Results", controller.getResultsDisplay());
+               showResultsWindow("Simulation Results", controller.getResultsDisplay(), true);
             } else {
                outputArea.setText("The simulation did not finish.\n");
                JOptionPane.showMessageDialog(frame, controller.getLastMessage(),
@@ -428,7 +428,7 @@ public class UserInterface {
                "Cannot analyze results", JOptionPane.WARNING_MESSAGE);
          return;
       }
-      showResultsWindow("Analysis of Saved Results", analysis);
+      showResultsWindow("Analysis of Saved Results", analysis, false);
    }
 
    // ------------------------------------------------------------------ UC5: reset data
@@ -461,25 +461,26 @@ public class UserInterface {
    // ------------------------------------------------------------------ helpers
 
    /** Shows text in its own window with a button to return to the main menu. */
-   private void showResultsWindow(String title, String text) {
-      JFrame resultsFrame = new JFrame(title);
-      resultsFrame.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
-      resultsFrame.setLayout(new BorderLayout());
+   private void showResultsWindow(String title, String text, boolean modal) {
+      JDialog resultsDialog = new JDialog(frame, title, modal);
+      resultsDialog.setDefaultCloseOperation(WindowConstants.DISPOSE_ON_CLOSE);
+      resultsDialog.setLayout(new BorderLayout());
+
       JTextArea area = new JTextArea(text);
       area.setEditable(false);
       area.setFont(resultsFont);
       area.setCaretPosition(0);
-      resultsFrame.add(new JScrollPane(area), BorderLayout.CENTER);
+      resultsDialog.add(new JScrollPane(area), BorderLayout.CENTER);
+
       JButton backBtn = new JButton("Return to Main Menu");
       backBtn.setFont(buttonFont);
-      backBtn.addActionListener(e -> {
-         resultsFrame.dispose();
-         frame.toFront();
-      });
-      resultsFrame.add(backBtn, BorderLayout.SOUTH);
-      resultsFrame.setSize(1400, 900);
-      resultsFrame.setLocationRelativeTo(frame);
-      resultsFrame.setVisible(true);
+      backBtn.addActionListener(e -> { resultsDialog.dispose(); });
+      resultsDialog.add(backBtn, BorderLayout.SOUTH);
+      resultsDialog.setSize(1400, 900);
+      resultsDialog.setLocationRelativeTo(frame);
+      resultsDialog.setVisible(true);
+      resultsDialog.toFront();
+      resultsDialog.requestFocus();
    }
 
    /** Returns an error message for a bad percentage (0 to 100, "%" allowed), or null if valid. */
